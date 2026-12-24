@@ -1,6 +1,8 @@
 # 구슬 룰렛 (Orb Roulette)
 
-광고, 트래커, 외부 서버 요청 없이 로컬에서 동작하는 구슬 추첨 룰렛 웹 앱입니다.
+광고, 트래커, 외부 서버 요청 없이 동작하는 구슬 추첨 룰렛 웹 앱입니다.
+
+- **라이브 데모 (GitHub Pages)**: https://junechol-ahn.github.io/adfree-roulette/
 
 ## 주요 기능
 
